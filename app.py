@@ -7,7 +7,7 @@ def home():
     return """
     <h1>Welcome to AWS DevOps Assignment 6</h1>
     <h2>Highly Available Web Application</h2>
-    <p>Deployed using AWS CI/CD Pipeline</p>
+    <p>Deployed using AWS CI/CD Pipeline WITH Manoj GK</p>
     """
 
 @app.route('/health')
