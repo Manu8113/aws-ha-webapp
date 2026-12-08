@@ -9,8 +9,8 @@ phases:
 
   build:
     commands:
-      - echo "Building AWS HA Application"
       - python3 -m py_compile app.py
+      - chmod +x scripts/*.sh
 
 artifacts:
   files:
