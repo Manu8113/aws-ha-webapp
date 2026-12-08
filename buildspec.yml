@@ -12,9 +12,9 @@ phases:
       - python3 -m py_compile app.py
       - chmod +x scripts/*.sh
 
-artifacts:
-  files:
-    - app.py
-    - requirements.txt
-    - appspec.yml
-    - scripts/**/*
+  artifacts:
+    files:
+      - app.py
+      - requirements.txt
+      - appspec.yml
+      - scripts/**/*
